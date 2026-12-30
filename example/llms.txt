@@ -1,0 +1,6 @@
+# Harbor Library
+
+> A fictional library for demonstrations.
+
+## Public information
+- [Homepage](https://example.org/): borrowing and opening hours.
